@@ -1,10 +1,5 @@
 {
     "$schema": "https://docs.renovatebot.com/renovate-schema.json",
     "enabled": true,
-    "dependencyDashboard": { "enabled": false },
-    "extends": [
-        "github>jheddings/regula",
-        "config:recommended",
-        "github>jheddings/regula:python"
-    ]
+    "dependencyDashboard": { "enabled": false }
 }
